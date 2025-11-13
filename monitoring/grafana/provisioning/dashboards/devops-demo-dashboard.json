@@ -1,0 +1,1 @@
+{"title": "DevOps Demo Dashboard", "panels": [{"type": "graph", "title": "Requests", "targets": [{"expr": "app_request_count"}]}], "schemaVersion": 39}
